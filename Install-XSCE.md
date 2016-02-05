@@ -10,7 +10,7 @@ Installing the School Server Community Edition
     * [Take a Short Cut](#take-a-short-cut)
     * [Create Your Own Short Cut](#create-your-own-short-cut)
 * [Configuring the Server](#configuring-the-server)
-    * [Server Security]#(server-security)
+    * [Server Security](#server-security)
     * [Configure Menu](#configure-menu)
     * [Supported Network Modes](#supported-network-modes)
     * [Enable Services](#enable-services)

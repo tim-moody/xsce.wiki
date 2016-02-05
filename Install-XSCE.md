@@ -213,4 +213,53 @@ Services on the XSCE School Server can be enable by checking a box in the Config
 
 ## Adding Content
 
-As of release 6.0 some, but not all, content can be added through the Admin Console.
+As of release 6.0 some, but not all, content can be added through the Admin Console. **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  You should also note that these space calculations may not reflect multiple types downloads happening simultaneously.
+
+The following can be added using the Admin Console:
+
+### Add with Admin Console
+
+Take the Install Content Menu item and view relevant **Help**.
+
+#### Zims
+
+Zims are compressed and indexed files prepared by http://kiwix.org.  They include the Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
+
+Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
+
+Monitor the progress of the download in Utilities->Display Job Status.
+
+When you have finished installing Zims, click **Restart the Kiwix Zim Server** so that it picks up the new Zims.
+
+#### RACHEL
+
+As of release 6.0 a single set of RACHEL modules can be downloaded, unzipped, and moved to the proper directory by taking the Install Content->Get RACHEL menu option.
+
+You can monitor the progress with Utilities->Display Job Status.
+
+#### Khan Academy Lite
+
+Take Install Content->Download Khan Academy Videos to launch KA Lite which has and administrative user interface to help with getting videos in various languages.
+
+### Add Manually
+
+#### Open Street Maps
+
+OSM is part of the Internet in a Box set of content.  To include it copy the following directories:
+
+* geonames_index to /library/knowledge/modules/geonames_index
+* openstreetmap to /library/knowledge/modules/openstreetmap
+
+The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10 or some other level less than 15.
+
+#### Other Content
+
+Content such as pdfs, doc files, videos, images, and html can be copied to /library/content and it will appear under the web server link /other where the user can browse to any content that is there.
+
+Similarly, any such content put onto a USB stick in a directory 
+
+* /share
+* /Share
+* /PirateShare
+
+will appear under the /content URL.  See [link] for more details.

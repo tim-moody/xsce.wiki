@@ -13,6 +13,11 @@
     * [Supported Network Modes](#supported-network-modes)
     * [Enable Services](#enable-services)
 * [Adding Content](#adding-content)
+    * [Zims](#zims)
+    * [RACHEL](#rachel)
+    * [Khan Academy Lite](#khan-academy-lite)
+    * [Open Street Maps](#open-street-maps)
+    * [Other Content](#other-content)
 
 ## Overview
 

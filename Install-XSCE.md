@@ -1,6 +1,4 @@
-==============================================
-Installing the School Server Community Edition
-==============================================
+# Installing the XSCE School Server
 
 ## Quick Links
 

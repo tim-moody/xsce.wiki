@@ -4,7 +4,7 @@
 
 * [Overview](#overview)
 * [Installing the Software](#installing-the-software)
-    * [Do Everything from Scratch](#do-everythingsfrom-scratch)
+    * [Do Everything from Scratch](#do-everything-from-scratch)
     * [Take a Short Cut](#take-a-short-cut)
     * [Create Your Own Short Cut](#create-your-own-short-cut)
 * [Configuring the Server](#configuring-the-server)
@@ -67,11 +67,9 @@ Here is the complete list of the steps required. Some may already be done.
 
 There is a growing list of downloadable files that have everything from the steps listed above to a particular configuration and even content.
 
-In general the process of using one of these files is to download it to a separate computer and then write it to storage media for the target machine. What happens next
-depends on the specific file downloaded.
+In general the process of using one of these files is to download it to a separate computer and then write it to storage media for the target machine. What happens next depends on the specific file downloaded.
 
-You will need tools to uncompress these files and write them to storage.  On Linux and MacOS these tools will already likely be there.
-On Windows you will need to download them.
+You will need tools to decompress these files and write them to storage.  On Linux and MacOS these tools will already likely be there. On Windows you will need to download them.
 
 #### Tools
 
@@ -103,7 +101,7 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
 Images in various sizes and flavors can be downloaded from [link]
 
-The instruction for writing the image to an sd card are the same a for a Raspberry Pi.
+The instructions for writing the image to an sd card are the same a for a Raspberry Pi.
 
 #### Intel-based NUC
 
@@ -203,7 +201,7 @@ A user can select one of three server roles:
 
    * Lan-Controller (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines schoolserver for all clients)
    * Gateway -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to block porn(dansguardian), site "whitelists" if wanted
-   * Appliance -- no firewall, no dhpcd, no dns, just a contrubutor to an already existing network
+   * Appliance -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
 Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of ip addresses, that adapter will be the internet, and the other the wifi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
 
@@ -213,6 +211,6 @@ The XSCE installation attempts to determine the network topology based on the nu
 
 Services on the XSCE School Server can be enable by checking a box in the Configure->Enable Services menu item.
 
-# Adding Content
+## Adding Content
 
-
+As of release 6.0 some, but not all, content can be added through the Admin Console.

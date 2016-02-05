@@ -193,6 +193,9 @@ Once the password has been set you should start with the Configure menu item.  T
 1. Select each sub-menu item and enter any desired parameters.  **Help** is available for each screen and parameter.
 1. Click **Save Configuration**
 1. Click **Install Configured Options**
+1. Monitor the progress of the Configuration job in Utilities->Display Job Status.  
+
+This job can take a substantial amount of time depending on the capacity of the platform involved and how much of the software was included in the initial image.
 
 At this point you are ready to proceed to [Adding Content](#adding-content)
 

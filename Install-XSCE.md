@@ -11,6 +11,7 @@ Installing the School Server Community Edition
     * [Create Your Own Short Cut](#create-your-own-short-cut)
 * [Configuring the Server](#configuring-the-server)
     * [Supported Network Modes](#supported-network-modes)
+    * [Enable Services](#enable-services)
 * [Adding Content](#adding-content)
 
 ## Overview
@@ -179,7 +180,13 @@ This permits selection of options, services, languages, etc to permit additional
 
 Please click on the **Help** link to get detailed information on configuration options.
 
-You should start with the Configure menu item.  The overall process is:
+### Server Security
+
+The first time you sign into the Administrative Console would be the best time to change the password.  Select the Utilities menu option and the first item, change password.  Fill in the form and click Change Password.
+
+### Configure Menu
+
+Once the password has been set you should start with the Configure menu item.  The overall process is:
 
 1. Select each sub-menu item and enter any desired parameters.  **Help** is available for each screen and parameter.
 1. Click **Save Configuration**
@@ -202,11 +209,6 @@ The XSCE installation attempts to determine the network topology based on the nu
 ### Enable Services
 
 Services on the XSCE School Server can be enable by checking a box in the Configure->Enable Services menu item.
-
-### A Note on Server Security
-
-The first time you sign into the Administrative Console would be the best time to change the password.  Select the Utilities menu option and the first
-item, change password.  Fill in the form and click Change Password.
 
 # Adding Content
 

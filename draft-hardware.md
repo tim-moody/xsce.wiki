@@ -1,28 +1,14 @@
-# XSCE School Server Hardware
+# XSCE School Server Platforms
 
-## Quick Links
+## Operating Systems
 
-* [Overview](#overview)
-* [Installing the Software](#installing-the-software)
-    * [Do Everything from Scratch](#do-everything-from-scratch)
-    * [Take a Short Cut](#take-a-short-cut)
-    * [Create Your Own Short Cut](#create-your-own-short-cut)
-* [Configuring the Server](#configuring-the-server)
-    * [Server Security](#server-security)
-    * [Configure Menu](#configure-menu)
-    * [Supported Network Modes](#supported-network-modes)
-    * [Enable Services](#enable-services)
-* [Adding Content](#adding-content)
-    * [Zims](#zims)
-    * [RACHEL](#rachel)
-    * [Khan Academy Lite](#khan-academy-lite)
-    * [Open Street Maps](#open-street-maps)
-    * [Other Content](#other-content)
-
+* CentOS 7 64 bit version
+* Fedora 22 and 23 (experimental) both 64 bit and 32 bit versions
+* Fedora 18 32 bit on XO laptops
 
 ## Hardware Platforms
 
-Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22 - 23.
+Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22 and 23.
 
 In practice, XSCE has been tested on the following platforms and configurations.
 
@@ -30,13 +16,19 @@ In practice, XSCE has been tested on the following platforms and configurations.
 
 Typically configured with 4 to 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal wifi adapter.
 
+Tested with Centos 7.1 and Fedora 22 and 23.
+
 #### OLPC XO-1.5, XO-1.75, XO-4
 
-OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a subset of the content found on machines with more storage or with an external hard drive
+OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a subset of the content found on machines with more storage or with an external hard drive.
+
+Only Fedora 18 available.
 
 #### Raspberry Pi 2
 
 1 Gigabyte of RAM with an external micro SD card of 32, 64, or 128 Gigabyte capacity.  Four USB ports allow the addition of ethernet dongles, a wifi adapter, and possibly additional storage.
+
+Tested with Fedora 22.
 
 #### VBox VM
 
@@ -51,10 +43,7 @@ A number of users have successfully deployed XSCE on late model desktop and lapt
 Each of the above devices may have one or more network adapters.  These may be internal ethernet, internal or external wifi, or ethernet dongles.  The role the server
 is able to play in the network will depend on what adapters and connections it has.
 
-Some typical configurations are:
-
-Gateway Installation Network Configurations
-===========================================
+#### Sample Gateway Configurations
 
 | **One Dongle**
 |    eth0 - internal wifi for gateway

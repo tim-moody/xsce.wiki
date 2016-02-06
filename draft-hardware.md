@@ -28,7 +28,7 @@ In practice, XSCE has been tested on the following platforms and configurations.
 
 #### NUC - Intel's Next Unit of Computing
 
-Typically configured with 4 - 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Some models have an internal wifi adapter.
+Typically configured with 4 to 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal wifi adapter.
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 

@@ -267,4 +267,4 @@ Similarly, any such content put onto a USB stick in a directory
 * /Share
 * /PirateShare
 
-will appear under the /content URL.  See [link] for more details.
+will appear under the /content URL when it is plugged into a USB port on the server.  See [link] for more details.

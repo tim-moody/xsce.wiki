@@ -40,22 +40,17 @@ A number of users have successfully deployed XSCE on late model desktop and lapt
 
 ## Network Adapters
 
-Each of the above devices may have one or more network adapters.  These may be internal ethernet, internal or external wifi, or ethernet dongles.  The role the server
-is able to play in the network will depend on what adapters and connections it has.
+Each of the above devices may have one or more network adapters.  These may be internal ethernet, internal or external wifi, or ethernet dongles.  The role the server is able to play in the network will depend on what adapters and connections it has.
 
 #### Sample Gateway Configurations
 
-| **One Dongle**
-|    eth0 - internal wifi for gateway
-|    eth1 - usb ethernet for schoolserver LAN connected to an access point
+* WAN on internal WiFi and LAN on internal Ethernet
+* WAN on internal Ethernet and LAN on internal or external WiFi as Access Point
+* WAN on Ethernet dongle and LAN on internal Ethernet with optional bridged internal/external WiFi as Access Point
 
-| **Two Dongle**
-|    eth0 - internal wifi not used
-|    eth1 - usb ethernet for gateway
-|    eth2 - usb ethernet for schoolserver LAN connected to an access point
+#### Sample Appliance Configurations
 
-Non-Gateway (aka "Appliance") Installation Network Configurations
-================================================================
+* Internal WiFi connected to an existing LAN
 
 **NOTE:** Appliance installs integrate into existing networking infrastructure and do not include dhcpd, squid, dansguardian, or wondershaper.  This installation does not behave as an internet gateway.
 
